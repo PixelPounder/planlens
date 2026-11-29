@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-11-29",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,12 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2026-11-29T15:01:23.760Z",
+      "kind": "scheduled_watch",
+      "run_url": "https://cursor.com/agents/bc-9ff2c563-efc8-4898-96b3-b0fb32a216b5",
+      "note": "Cursor Cloud cron; check.mjs OK; upstream release tags unchanged vs 2026-11-28; gh 401 with GH_TOKEN else 0 open support issues; Polar skipped; marketplaces not listed. LAUNCH unattended rows still undemonstrated."
+    }
+  ]
 }
