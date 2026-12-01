@@ -1,17 +1,17 @@
 {
-  "ran_at": "2026-11-30T15:00:18.582Z",
+  "ran_at": "2026-12-01T15:04:07.022Z",
   "script": "planlens/ops/watch/check.mjs",
   "support_inbox": "https://github.com/PixelPounder/planlens/issues",
   "automation": {
     "id": "3d19f091-a27c-11f1-b532-320a589b8025",
-    "run_bc_id": "bc-7e3311a4-d64f-42d2-8ee4-d2195dc61eca",
-    "run_url": "https://cursor.com/agents/bc-7e3311a4-d64f-42d2-8ee4-d2195dc61eca",
+    "run_bc_id": "bc-686cd3e7-f29c-4ae4-8e2e-61e84cc84d27",
+    "run_url": "https://cursor.com/agents/bc-686cd3e7-f29c-4ae4-8e2e-61e84cc84d27",
     "trigger": "cron",
     "runtime": "cursor_cloud"
   },
   "github_issues_checked": true,
   "github_issues_open_count": 0,
-  "github_issues_note": "gh issue list succeeded after unsetting invalid GH_TOKEN; cursor-github MCP confirms 0 open support issues.",
+  "github_issues_note": "gh issue list succeeded after unsetting invalid GH_TOKEN; cursor-github MCP confirms 0 open support issues (open PRs are ops evidence only).",
   "polar_checked": false,
   "polar_skip_reason": "no Polar API token in environment",
   "marketplace_checked": false,
@@ -23,9 +23,9 @@
       "html_url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2"
     },
     "opentofu": {
-      "tag": "v1.13.10",
-      "published_at": "2026-11-23T19:10:12Z",
-      "html_url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.10"
+      "tag": "v1.13.11",
+      "published_at": "2026-11-30T15:11:05Z",
+      "html_url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11"
     },
     "vscode": {
       "tag": "1.148.0",
@@ -38,7 +38,13 @@
       "html_url": "https://github.com/hashicorp/vscode-terraform/releases/tag/v2.40.1"
     }
   },
-  "changed": [],
+  "changed": [
+    {
+      "id": "opentofu",
+      "from": "v1.13.10",
+      "to": "v1.13.11"
+    }
+  ],
   "errors": [
     {
       "step": "gh issue list",
