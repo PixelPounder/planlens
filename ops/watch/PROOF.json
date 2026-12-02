@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-02",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,24 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2026-11-30T15:00:18.582Z",
+      "kind": "scheduled_watch",
+      "run_url": "https://cursor.com/agents/bc-7e3311a4-d64f-42d2-8ee4-d2195dc61eca",
+      "note": "Cursor Cloud cron; check.mjs OK; upstream release tags unchanged vs 2026-11-29 (terraform v1.17.2, opentofu v1.13.10, vscode 1.148.0, hashicorp-vscode-terraform v2.40.1); gh 401 with GH_TOKEN else 0 open support issues; Polar skipped; marketplaces not listed. LAUNCH unattended rows still undemonstrated."
+    },
+    {
+      "at": "2026-12-01T15:04:07.022Z",
+      "kind": "scheduled_watch",
+      "run_url": "https://cursor.com/agents/bc-686cd3e7-f29c-4ae4-8e2e-61e84cc84d27",
+      "note": "Cursor Cloud cron; check.mjs OK; opentofu v1.13.10→v1.13.11; terraform v1.17.2, vscode 1.148.0, hashicorp-vscode-terraform v2.40.1 unchanged; gh 401 with GH_TOKEN else 0 open support issues; Polar skipped; marketplaces not listed. LAUNCH unattended rows still undemonstrated."
+    },
+    {
+      "at": "2026-12-02T15:01:13.243Z",
+      "kind": "scheduled_watch",
+      "run_url": "https://cursor.com/agents/bc-cc2d1b87-3556-4ede-a7a8-da340c7dfa6a",
+      "note": "Cursor Cloud cron; check.mjs OK; terraform v1.17.2→v1.17.3, vscode 1.148.0→1.149.0; opentofu v1.13.11, hashicorp-vscode-terraform v2.40.1 unchanged; gh 401 with GH_TOKEN else 0 open support issues; Polar skipped; marketplaces not listed. LAUNCH unattended rows still undemonstrated."
+    }
+  ]
 }
