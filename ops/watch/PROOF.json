@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-04",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,12 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2026-12-04T15:02:42.927Z",
+      "kind": "scheduled_watch",
+      "run_url": "https://cursor.com/agents/bc-cca047fc-3299-4b82-83f9-c5161b7ae8ae",
+      "note": "Cursor Cloud cron; check.mjs OK; upstream tags unchanged vs prior run (terraform v1.17.3, vscode 1.149.0); gh 401 with GH_TOKEN else 0 open issues; Polar skipped; marketplaces not listed. LAUNCH unattended rows still undemonstrated."
+    }
+  ]
 }
