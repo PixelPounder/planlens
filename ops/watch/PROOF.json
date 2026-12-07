@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
@@ -33,6 +33,12 @@
       "kind": "scheduled_watch",
       "run_url": "https://cursor.com/agents/bc-331d376e-6333-471f-bf1e-25180e66a652",
       "note": "Cursor Cloud cron; check.mjs OK; upstream tags unchanged vs 2026-12-05; 0 open issues (gh after unset GH_TOKEN); gh 401 with GH_TOKEN in env; Polar skipped; marketplaces not listed. gh credential error recorded — not all-clear for bare gh. LAUNCH unattended rows still undemonstrated."
+    },
+    {
+      "at": "2026-12-07T15:00:59.004Z",
+      "kind": "scheduled_watch",
+      "run_url": "https://cursor.com/agents/bc-93e4a949-eb0c-4f1b-b96c-3c13cbf5c2a2",
+      "note": "Cursor Cloud cron; check.mjs OK; upstream tags unchanged vs 2026-12-06; 0 open support issues (gh after unset GH_TOKEN); gh 401 with GH_TOKEN in env; Polar skipped; marketplaces not listed. gh credential error recorded — not all-clear for bare gh. LAUNCH unattended rows still undemonstrated."
     }
   ]
 }

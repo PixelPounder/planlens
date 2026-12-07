@@ -1,17 +1,17 @@
 {
-  "ran_at": "2026-12-06T15:03:36.890Z",
+  "ran_at": "2026-12-07T15:00:59.004Z",
   "script": "planlens/ops/watch/check.mjs",
   "support_inbox": "https://github.com/PixelPounder/planlens/issues",
   "automation": {
     "id": "3d19f091-a27c-11f1-b532-320a589b8025",
-    "run_bc_id": "bc-331d376e-6333-471f-bf1e-25180e66a652",
-    "run_url": "https://cursor.com/agents/bc-331d376e-6333-471f-bf1e-25180e66a652",
+    "run_bc_id": "bc-93e4a949-eb0c-4f1b-b96c-3c13cbf5c2a2",
+    "run_url": "https://cursor.com/agents/bc-93e4a949-eb0c-4f1b-b96c-3c13cbf5c2a2",
     "trigger": "cron",
     "runtime": "cursor_cloud"
   },
   "github_issues_checked": true,
   "github_issues_open_count": 0,
-  "github_issues_note": "gh issue list --json empty with GH_TOKEN unset. cursor-github list_issues confirms 0 open issues.",
+  "github_issues_note": "gh issue list --json empty with GH_TOKEN unset; cursor-github search is:issue is:open count 0. Open PRs from prior evidence commits are not support issues.",
   "polar_checked": false,
   "polar_skip_reason": "no Polar API token in environment",
   "marketplace_checked": false,
@@ -39,7 +39,7 @@
     }
   },
   "changed": [],
-  "changed_note": "Upstream release tags unchanged vs 2026-12-05 scheduled watch evidence.",
+  "changed_note": "Upstream release tags unchanged vs 2026-12-06 scheduled watch evidence.",
   "errors": [
     {
       "step": "gh issue list",
