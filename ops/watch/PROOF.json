@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-09",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,20 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2026-12-08T15:00:33.585Z",
+      "type": "scheduled_watch",
+      "result": "partial",
+      "run_url": "https://cursor.com/agents/bc-a762d79d-1d7f-4720-b8b9-0ffbfed4498a",
+      "notes": "Cron automation in Cursor Cloud. check.mjs OK; upstream release tags changed. gh CLI 401; issues via MCP: 0 open. No Polar token. Marketplaces not listed. all_clear false per gh failure."
+    },
+    {
+      "at": "2026-12-09T15:02:07.404Z",
+      "type": "scheduled_watch",
+      "result": "partial",
+      "run_url": "https://cursor.com/agents/bc-f9e9953d-cfdb-40c0-9cc7-f2a2397f72fc",
+      "notes": "Cron automation in Cursor Cloud. check.mjs OK; VS Code 1.149.0→1.150.0; other upstream tags unchanged. gh CLI 401; 0 open issues with GH_TOKEN unset. No Polar token. Marketplaces not listed. all_clear false per gh failure."
+    }
+  ]
 }
