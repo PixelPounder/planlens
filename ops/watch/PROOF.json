@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-12",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,14 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2026-12-12T15:04:32.370Z",
+      "kind": "scheduled_hourly_proof",
+      "cursor_run_id": "bc-f421f5ce-48af-441e-b890-c082dba84643",
+      "cursor_run_url": "https://cursor.com/agents/bc-f421f5ce-48af-441e-b890-c082dba84643",
+      "result": "partial",
+      "notes": "0 open issues. Release tags unchanged (terraform v1.17.3, opentofu v1.13.11, vscode 1.150.0, hashicorp-vscode-terraform v2.40.1). Unauthenticated GitHub API HTTP 403; watch script now falls back to gh api. GH_TOKEN env invalid (401) — not all-clear. Polar skipped. Marketplaces not listed."
+    }
+  ]
 }
