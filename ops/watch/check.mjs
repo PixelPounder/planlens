@@ -5,6 +5,7 @@
  * Usage (from repo root):
  *   node planlens/ops/watch/check.mjs
  */
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -23,6 +24,25 @@ const SOURCES = [
   },
 ];
 
+function parseReleaseBody(body) {
+  return {
+    tag: typeof body.tag_name === "string" ? body.tag_name : null,
+    published_at: typeof body.published_at === "string" ? body.published_at : null,
+    html_url: typeof body.html_url === "string" ? body.html_url : null,
+  };
+}
+
+function latestTagViaGh(apiPath) {
+  const env = { ...process.env };
+  delete env.GH_TOKEN;
+  const out = execFileSync("gh", ["api", apiPath], {
+    encoding: "utf8",
+    env,
+    timeout: 20_000,
+  });
+  return parseReleaseBody(JSON.parse(out));
+}
+
 async function latestTag(url) {
   const res = await fetch(url, {
     headers: {
@@ -32,15 +52,15 @@ async function latestTag(url) {
     },
     signal: AbortSignal.timeout(20_000),
   });
-  if (!res.ok) {
+  if (res.ok) {
+    return parseReleaseBody(await res.json());
+  }
+  const apiPath = url.replace("https://api.github.com/", "");
+  try {
+    return latestTagViaGh(apiPath);
+  } catch {
     throw new Error(`HTTP ${res.status}`);
   }
-  const body = await res.json();
-  return {
-    tag: typeof body.tag_name === "string" ? body.tag_name : null,
-    published_at: typeof body.published_at === "string" ? body.published_at : null,
-    html_url: typeof body.html_url === "string" ? body.html_url : null,
-  };
 }
 
 let previous = null;
