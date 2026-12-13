@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-13",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,14 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2026-12-13T15:02:37.321Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "cursor_agent_id": "bc-9bcea587-8eef-4127-9032-b112f956616e",
+      "cursor_agent_url": "https://cursor.com/agents/bc-9bcea587-8eef-4127-9032-b112f956616e",
+      "result": "passed",
+      "notes": "Cron automation fired in Cursor Cloud; check.mjs public signals OK; 0 open issues via gh (GH_TOKEN unset). GH_TOKEN env 401 recorded in last-run errors — not all-clear. Polar skipped. Marketplaces not listed. LAUNCH owner-machine drills still undemonstrated."
+    }
+  ]
 }
