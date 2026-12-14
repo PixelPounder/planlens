@@ -1,55 +1,51 @@
 {
-  "ran_at": "2026-08-27T11:58:24.639Z",
+  "ran_at": "2026-12-14T15:02:55.055Z",
   "script": "planlens/ops/watch/check.mjs",
-  "support_inbox": null,
-  "github_issues_checked": false,
-  "github_issues_note": "This script does not call gh. Daily automation should run `gh issue list` when the public repo exists.",
+  "support_inbox": "https://github.com/PixelPounder/planlens/issues",
+  "operator": {
+    "execution": "cursor_cloud_scheduled",
+    "cursor_agent_id": "bc-84ba724c-96ac-4482-8c38-adab3a26630c",
+    "cursor_agent_url": "https://cursor.com/agents/bc-84ba724c-96ac-4482-8c38-adab3a26630c",
+    "cursor_automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+    "cron": "0 15 * * *"
+  },
+  "github_issues_checked": true,
+  "github_issues_open_count": 0,
+  "github_issues_note": "`gh issue list` succeeded with GH_TOKEN unset (cursor gh hosts.yml). GH_TOKEN in the environment is invalid (401 Bad credentials) — do not treat GH_TOKEN as authenticated.",
   "polar_checked": false,
+  "polar_note": "No Polar API credentials in environment; skipped.",
   "marketplace_checked": false,
+  "marketplace_note": "STATE marketplaces vscode/openvsx are not_listed; no listing URLs to fetch.",
   "signals": {
     "terraform": {
-      "tag": "v1.16.0",
-      "published_at": "2026-08-26T13:05:28Z",
-      "html_url": "https://github.com/hashicorp/terraform/releases/tag/v1.16.0"
+      "tag": "v1.17.3",
+      "published_at": "2026-12-02T13:43:10Z",
+      "html_url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3"
     },
     "opentofu": {
-      "tag": "v1.12.6",
-      "published_at": "2026-08-19T11:40:07Z",
-      "html_url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.6"
+      "tag": "v1.13.11",
+      "published_at": "2026-11-30T15:11:05Z",
+      "html_url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.11"
     },
     "vscode": {
-      "tag": "1.135.0",
-      "published_at": "2026-08-26T16:52:46Z",
-      "html_url": "https://github.com/microsoft/vscode/releases/tag/1.135.0"
+      "tag": "1.150.0",
+      "published_at": "2026-12-09T10:54:01Z",
+      "html_url": "https://github.com/microsoft/vscode/releases/tag/1.150.0"
     },
     "hashicorp-vscode-terraform": {
-      "tag": "v2.40.0",
-      "published_at": "2026-07-27T05:38:05Z",
-      "html_url": "https://github.com/hashicorp/vscode-terraform/releases/tag/v2.40.0"
+      "tag": "v2.40.1",
+      "published_at": "2026-11-02T10:35:32Z",
+      "html_url": "https://github.com/hashicorp/vscode-terraform/releases/tag/v2.40.1"
     }
   },
-  "changed": [
+  "changed": [],
+  "changed_note": "Upstream release tags unchanged vs automation evidence 2026-12-13.",
+  "errors": [
     {
-      "id": "terraform",
-      "from": null,
-      "to": "v1.16.0"
-    },
-    {
-      "id": "opentofu",
-      "from": null,
-      "to": "v1.12.6"
-    },
-    {
-      "id": "vscode",
-      "from": null,
-      "to": "1.135.0"
-    },
-    {
-      "id": "hashicorp-vscode-terraform",
-      "from": null,
-      "to": "v2.40.0"
+      "component": "GH_TOKEN",
+      "error": "401 Bad credentials when GH_TOKEN is set (gh auth status)"
     }
   ],
-  "errors": [],
+  "all_clear": false,
   "owner_interrupt_required": false
 }
