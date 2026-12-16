@@ -28,7 +28,7 @@
       "run_url": "https://cursor.com/agents/bc-39a333d0-08a9-4aa0-a132-55a489d462ba",
       "result": "partial",
       "summary": "Scheduled Cursor Cloud watch: 0 open issues; public fetch HTTP 403 on all release sources; gh api fallback OK; invalid GH_TOKEN env 401; Polar skipped; marketplaces not listed. Not all-clear.",
-      "commit": "pending"
+      "commit": "99f77f1"
     }
   ]
 }
