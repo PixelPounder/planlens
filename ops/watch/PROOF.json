@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-16",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,14 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "ran_at": "2026-12-16T15:00:46.553Z",
+      "run_id": "bc-39a333d0-08a9-4aa0-a132-55a489d462ba",
+      "run_url": "https://cursor.com/agents/bc-39a333d0-08a9-4aa0-a132-55a489d462ba",
+      "result": "partial",
+      "summary": "Scheduled Cursor Cloud watch: 0 open issues; public fetch HTTP 403 on all release sources; gh api fallback OK; invalid GH_TOKEN env 401; Polar skipped; marketplaces not listed. Not all-clear.",
+      "commit": "pending"
+    }
+  ]
 }
