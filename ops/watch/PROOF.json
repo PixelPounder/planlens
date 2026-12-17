@@ -36,7 +36,7 @@
       "run_url": "https://cursor.com/agents/bc-f248a2d9-34ef-42fd-b769-f25aafc3f05d",
       "result": "partial",
       "summary": "Scheduled Cursor Cloud watch: 0 open issues; public release fetch OK; OpenTofu v1.13.11→v1.13.12; invalid GH_TOKEN env 401; Polar skipped; marketplaces not listed. Not all-clear.",
-      "commit": "af2eb30"
+      "commit": "c4c212e"
     }
   ]
 }
