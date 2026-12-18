@@ -44,7 +44,7 @@
       "run_url": "https://cursor.com/agents/bc-6d23f30b-896d-4863-bc23-b633adc1973d",
       "result": "partial",
       "summary": "Scheduled Cursor Cloud watch: 0 open issues; public release fetch OK; upstream tags unchanged vs 2026-12-17; invalid GH_TOKEN env 401; Polar skipped; marketplaces not listed. Not all-clear.",
-      "commit": "874906c"
+      "commit": "f8733f5"
     }
   ]
 }
