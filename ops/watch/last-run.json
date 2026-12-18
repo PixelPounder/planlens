@@ -1,12 +1,12 @@
 {
-  "ran_at": "2026-12-17T15:01:30.511Z",
+  "ran_at": "2026-12-18T15:03:47.456Z",
   "script": "planlens/ops/watch/check.mjs",
   "cursor_automation": {
     "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
-    "run_id": "bc-f248a2d9-34ef-42fd-b769-f25aafc3f05d",
-    "run_url": "https://cursor.com/agents/bc-f248a2d9-34ef-42fd-b769-f25aafc3f05d",
+    "run_id": "bc-6d23f30b-896d-4863-bc23-b633adc1973d",
+    "run_url": "https://cursor.com/agents/bc-6d23f30b-896d-4863-bc23-b633adc1973d",
     "trigger": "cron",
-    "triggered_at": "2026-12-17T15:01:15.578Z"
+    "triggered_at": "2026-12-18T15:02:57.492Z"
   },
   "support_inbox": "https://github.com/PixelPounder/planlens/issues",
   "github_issues_checked": true,
@@ -40,18 +40,12 @@
       "html_url": "https://github.com/hashicorp/vscode-terraform/releases/tag/v2.40.1"
     }
   },
-  "signals_changed_vs_prior_committed_baseline": [
-    {
-      "id": "opentofu",
-      "from": "v1.13.11",
-      "to": "v1.13.12"
-    }
-  ],
+  "signals_changed_vs_prior_committed_baseline": [],
   "changed": [],
   "errors": [
     {
       "id": "gh_with_GH_TOKEN_set",
-      "error": "HTTP 401 Bad credentials on gh issue list / graphql"
+      "error": "HTTP 401 Bad credentials on gh auth status / graphql"
     }
   ],
   "all_clear": false,

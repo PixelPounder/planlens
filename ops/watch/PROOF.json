@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
@@ -37,6 +37,14 @@
       "result": "partial",
       "summary": "Scheduled Cursor Cloud watch: 0 open issues; public release fetch OK; OpenTofu v1.13.11→v1.13.12; invalid GH_TOKEN env 401; Polar skipped; marketplaces not listed. Not all-clear.",
       "commit": "c4c212e"
+    },
+    {
+      "ran_at": "2026-12-18T15:03:47.456Z",
+      "run_id": "bc-6d23f30b-896d-4863-bc23-b633adc1973d",
+      "run_url": "https://cursor.com/agents/bc-6d23f30b-896d-4863-bc23-b633adc1973d",
+      "result": "partial",
+      "summary": "Scheduled Cursor Cloud watch: 0 open issues; public release fetch OK; upstream tags unchanged vs 2026-12-17; invalid GH_TOKEN env 401; Polar skipped; marketplaces not listed. Not all-clear.",
+      "commit": "874906c"
     }
   ]
 }
