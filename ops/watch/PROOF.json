@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-20",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,20 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2026-12-19T15:00:17.046Z",
+      "kind": "scheduled_watch_cloud",
+      "result": "partial",
+      "run_url": "https://cursor.com/agents/bc-f3c9cba9-771b-430f-aa04-62d050b2ce7d",
+      "notes": "Cron-fired Cursor Cloud automation. check.mjs OK (terraform/opentofu/vscode/terraform-ext tag bumps). gh CLI 401 on issue list; 0 open issues via GitHub integration. POLAR_ACCESS_TOKEN absent. Marketplaces not_listed. Not owner-machine unattended proofs."
+    },
+    {
+      "at": "2026-12-20T15:02:28.646Z",
+      "kind": "scheduled_watch_cloud",
+      "result": "partial",
+      "run_url": "https://cursor.com/agents/bc-a865f3ff-19c5-4669-ad24-fbdf39fc73fa",
+      "notes": "Cron-fired Cursor Cloud automation. check.mjs OK; upstream release tags unchanged vs 2026-12-19. gh CLI 401; 0 open support issues (GH_TOKEN unset). POLAR_ACCESS_TOKEN absent. Marketplaces not_listed. Not all-clear. Owner-machine LAUNCH drills still undemonstrated."
+    }
+  ]
 }
