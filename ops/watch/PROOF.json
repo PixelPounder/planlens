@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-21",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,27 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "ran_at": "2026-12-21T15:02:21.648Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "cursor_automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+      "cursor_run_id": "bc-08320e54-bf7b-4ed7-bb2a-2eaf31988737",
+      "cursor_run_url": "https://cursor.com/agents/bc-08320e54-bf7b-4ed7-bb2a-2eaf31988737",
+      "check_mjs_errors": [],
+      "open_support_issues": 0,
+      "signal_changes_since_committed_baseline": [
+        "terraform v1.16.0→v1.17.3",
+        "opentofu v1.12.6→v1.13.12",
+        "vscode 1.135.0→1.151.1",
+        "hashicorp-vscode-terraform v2.40.0→v2.40.1"
+      ],
+      "watch_errors": [
+        "gh_token_env: GH_TOKEN in environment invalid (401)"
+      ],
+      "all_clear": false,
+      "polar": "skipped_no_env_credentials",
+      "marketplaces": "skipped_not_listed"
+    }
+  ]
 }
