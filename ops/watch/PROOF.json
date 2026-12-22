@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
@@ -35,6 +35,13 @@
       "result": "partial",
       "run_url": "https://cursor.com/agents/bc-a865f3ff-19c5-4669-ad24-fbdf39fc73fa",
       "notes": "Cron-fired Cursor Cloud automation. check.mjs OK; upstream release tags unchanged vs 2026-12-19. gh CLI 401; 0 open support issues (GH_TOKEN unset). POLAR_ACCESS_TOKEN absent. Marketplaces not_listed. Not all-clear. Owner-machine LAUNCH drills still undemonstrated."
+    },
+    {
+      "at": "2026-12-22T15:02:21.805Z",
+      "kind": "scheduled_watch_cloud",
+      "result": "partial",
+      "run_url": "https://cursor.com/agents/bc-83420704-ddf6-4b92-a966-11a720ecc8a2",
+      "notes": "Cron-fired Cursor Cloud automation. check.mjs OK; upstream release tags unchanged vs 2026-12-20. gh CLI 401 with GH_TOKEN set; 0 open support issues with GH_TOKEN unset. No Polar credentials. Marketplaces not_listed. Not all-clear."
     }
   ]
 }

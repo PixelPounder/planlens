@@ -1,25 +1,30 @@
 {
-  "ran_at": "2026-12-20T15:02:41.402Z",
+  "ran_at": "2026-12-22T15:03:10.923Z",
   "script": "planlens/ops/watch/check.mjs",
   "automation": {
     "source": "cursor_cloud_cron",
     "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
-    "run_url": "https://cursor.com/agents/bc-a865f3ff-19c5-4669-ad24-fbdf39fc73fa",
+    "run_id": "bc-83420704-ddf6-4b92-a966-11a720ecc8a2",
+    "run_url": "https://cursor.com/agents/bc-83420704-ddf6-4b92-a966-11a720ecc8a2",
     "schedule": "0 15 * * *",
-    "triggered_at": "2026-12-20T15:02:28.646Z"
+    "triggered_at": "2026-12-22T15:02:21.805Z"
   },
   "support_inbox": "https://github.com/PixelPounder/planlens/issues",
   "github_issues_checked": true,
-  "github_issues_note": "gh issue list failed (HTTP 401 Bad credentials). Open issues enumerated with GH_TOKEN unset: 0. Not all-clear for gh CLI on this runner.",
+  "github_issues_note": "Listed with `gh issue list --json` after unsetting invalid GH_TOKEN; 0 open issues. `gh issue list --sort created` unsupported on this gh build (exit 1).",
   "gh_errors": [
     {
-      "command": "gh issue list --state open",
+      "command": "gh issue list (GH_TOKEN set in env)",
       "error": "HTTP 401: Bad credentials"
+    },
+    {
+      "command": "gh issue list --sort created",
+      "error": "unknown flag: --sort"
     }
   ],
   "open_issues_count": 0,
   "polar_checked": false,
-  "polar_note": "POLAR_ACCESS_TOKEN not set in environment; skipped.",
+  "polar_note": "No Polar API credentials in environment; skipped.",
   "marketplace_checked": false,
   "marketplace_note": "STATE marketplaces vscode/openvsx are not_listed; skipped.",
   "signals": {
@@ -44,12 +49,14 @@
       "html_url": "https://github.com/hashicorp/vscode-terraform/releases/tag/v2.40.1"
     }
   },
+  "signals_changed_vs_prior_committed_baseline": [],
   "changed": [],
   "errors": [
     {
-      "id": "gh_cli",
-      "error": "HTTP 401: Bad credentials (gh issue list)"
+      "id": "gh_cli_GH_TOKEN",
+      "error": "HTTP 401 Bad credentials when GH_TOKEN is set"
     }
   ],
+  "all_clear": false,
   "owner_interrupt_required": false
 }
