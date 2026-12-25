@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-25",
   "phase": "github_support_repo_created",
   "product": {
     "name": "Planlens",
@@ -50,10 +50,13 @@
   },
   "watch": {
     "script": "planlens/ops/watch/check.mjs",
-    "last_run": "2026-08-27T11:58:24.639Z",
-    "cursor_automation": "not_created",
+    "last_run": "2026-12-25T15:00:50.175Z",
+    "last_run_url": "https://cursor.com/agents/bc-1749a9f9-6eb0-4c48-b67a-83c531c0d793",
+    "cursor_automation": "created",
+    "cursor_automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
     "unattended_demonstrated": false,
-    "capability": "Public changelogs only until GitHub repo + gh auth + Polar org id exist. Cloud vs local execution is undemonstrated — see LAUNCH.md."
+    "capability": "Public changelogs + GitHub issue search (gh CLI unauthenticated in cloud; use GitHub API). LAUNCH.md unattended drills still undemonstrated.",
+    "last_gh_error": "2026-12-25: gh issue list 401 Bad credentials"
   },
   "deferred_tests": [
     "Run Plan against a real terraform/tofu binary in a trusted throwaway folder",
