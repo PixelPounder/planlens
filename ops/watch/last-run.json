@@ -1,55 +1,73 @@
 {
-  "ran_at": "2026-08-27T11:58:24.639Z",
+  "ran_at": "2026-12-25T15:00:50.175Z",
   "script": "planlens/ops/watch/check.mjs",
-  "support_inbox": null,
-  "github_issues_checked": false,
-  "github_issues_note": "This script does not call gh. Daily automation should run `gh issue list` when the public repo exists.",
+  "support_inbox": "https://github.com/PixelPounder/planlens/issues",
+  "cursor_automation": {
+    "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+    "run_id": "bc-1749a9f9-6eb0-4c48-b67a-83c531c0d793",
+    "run_url": "https://cursor.com/agents/bc-1749a9f9-6eb0-4c48-b67a-83c531c0d793",
+    "trigger": "cron",
+    "triggered_at": "2026-12-25T15:00:38.437Z",
+    "runtime": "cursor_cloud"
+  },
+  "github_issues_checked": true,
+  "github_issues_note": "gh issue list failed (401 Bad credentials). Open issues enumerated via Cursor GitHub integration: 0 open issues.",
+  "github_open_issues": 0,
+  "drill_issues": [],
   "polar_checked": false,
+  "polar_note": "No Polar API credentials in environment; skipped.",
   "marketplace_checked": false,
+  "marketplace_note": "STATE marketplaces vscode/openvsx not_listed; no listing URLs to fetch.",
   "signals": {
     "terraform": {
-      "tag": "v1.16.0",
-      "published_at": "2026-08-26T13:05:28Z",
-      "html_url": "https://github.com/hashicorp/terraform/releases/tag/v1.16.0"
+      "tag": "v1.17.3",
+      "published_at": "2026-12-02T13:43:10Z",
+      "html_url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3"
     },
     "opentofu": {
-      "tag": "v1.12.6",
-      "published_at": "2026-08-19T11:40:07Z",
-      "html_url": "https://github.com/opentofu/opentofu/releases/tag/v1.12.6"
+      "tag": "v1.13.13",
+      "published_at": "2026-12-22T15:08:45Z",
+      "html_url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13"
     },
     "vscode": {
-      "tag": "1.135.0",
-      "published_at": "2026-08-26T16:52:46Z",
-      "html_url": "https://github.com/microsoft/vscode/releases/tag/1.135.0"
+      "tag": "1.151.1",
+      "published_at": "2026-12-19T06:35:07Z",
+      "html_url": "https://github.com/microsoft/vscode/releases/tag/1.151.1"
     },
     "hashicorp-vscode-terraform": {
-      "tag": "v2.40.0",
-      "published_at": "2026-07-27T05:38:05Z",
-      "html_url": "https://github.com/hashicorp/vscode-terraform/releases/tag/v2.40.0"
+      "tag": "v2.40.1",
+      "published_at": "2026-11-02T10:35:32Z",
+      "html_url": "https://github.com/hashicorp/vscode-terraform/releases/tag/v2.40.1"
     }
   },
   "changed": [
     {
       "id": "terraform",
-      "from": null,
-      "to": "v1.16.0"
+      "from": "v1.16.0",
+      "to": "v1.17.3"
     },
     {
       "id": "opentofu",
-      "from": null,
-      "to": "v1.12.6"
+      "from": "v1.12.6",
+      "to": "v1.13.13"
     },
     {
       "id": "vscode",
-      "from": null,
-      "to": "1.135.0"
+      "from": "1.135.0",
+      "to": "1.151.1"
     },
     {
       "id": "hashicorp-vscode-terraform",
-      "from": null,
-      "to": "v2.40.0"
+      "from": "v2.40.0",
+      "to": "v2.40.1"
     }
   ],
-  "errors": [],
-  "owner_interrupt_required": false
+  "errors": [
+    {
+      "command": "gh issue list --repo PixelPounder/planlens",
+      "error": "401 Unauthorized: Bad credentials"
+    }
+  ],
+  "owner_interrupt_required": false,
+  "all_clear": false
 }
