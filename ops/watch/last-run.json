@@ -1,9 +1,9 @@
 {
-  "ran_at": "2026-12-27T15:01:59.365Z",
+  "ran_at": "2026-12-28T15:01:24.364Z",
   "script": "planlens/ops/watch/check.mjs",
   "cursor_automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
-  "cursor_run_id": "bc-23e7f65c-6758-43ad-b326-7e8e7ac1129f",
-  "cursor_run_url": "https://cursor.com/agents/bc-23e7f65c-6758-43ad-b326-7e8e7ac1129f",
+  "cursor_run_id": "bc-7755c01a-8035-4acd-8c49-1bb790ff73e3",
+  "cursor_run_url": "https://cursor.com/agents/bc-7755c01a-8035-4acd-8c49-1bb790ff73e3",
   "execution": "cursor_cloud_scheduled",
   "support_inbox": "https://github.com/PixelPounder/planlens/issues",
   "github_issues_checked": true,
@@ -37,7 +37,7 @@
     }
   },
   "signals_unchanged_vs_prior_cloud_run": {
-    "baseline": "2026-12-26 scheduled run",
+    "baseline": "2026-12-27 scheduled run",
     "unchanged": [
       "terraform v1.17.3",
       "opentofu v1.13.13",
@@ -50,6 +50,10 @@
     {
       "component": "gh",
       "error": "GH_TOKEN environment variable is set but invalid (HTTP 401); unset GH_TOKEN before gh issue list"
+    },
+    {
+      "component": "check.mjs",
+      "error": "Unauthenticated fetch returned HTTP 403 for terraform and vscode on first pass this run; check.mjs gh api fallback restored and re-run succeeded"
     }
   ],
   "owner_interrupt_required": false,
