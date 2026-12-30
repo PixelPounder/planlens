@@ -1,14 +1,14 @@
 {
-  "ran_at": "2026-12-28T15:01:24.364Z",
+  "ran_at": "2026-12-30T15:03:57.749Z",
   "script": "planlens/ops/watch/check.mjs",
   "cursor_automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
-  "cursor_run_id": "bc-7755c01a-8035-4acd-8c49-1bb790ff73e3",
-  "cursor_run_url": "https://cursor.com/agents/bc-7755c01a-8035-4acd-8c49-1bb790ff73e3",
+  "cursor_run_id": "bc-3f5e974b-8c6e-4e13-a793-31057f57079d",
+  "cursor_run_url": "https://cursor.com/agents/bc-3f5e974b-8c6e-4e13-a793-31057f57079d",
   "execution": "cursor_cloud_scheduled",
   "support_inbox": "https://github.com/PixelPounder/planlens/issues",
   "github_issues_checked": true,
   "github_issues_open_count": 0,
-  "github_issues_method": "gh issue list with GH_TOKEN unset (cursor hosts.yml auth)",
+  "github_issues_method": "gh issue list with GH_TOKEN unset; confirmed via GitHub search is:issue is:open",
   "github_issues_note": "GH_TOKEN is set in the runner environment but returns HTTP 401; issue inbox polled only after unsetting GH_TOKEN.",
   "polar_checked": false,
   "polar_note": "No Polar API credentials in environment; skipped.",
@@ -21,9 +21,9 @@
       "html_url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3"
     },
     "opentofu": {
-      "tag": "v1.13.13",
-      "published_at": "2026-12-22T15:08:45Z",
-      "html_url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.13"
+      "tag": "v1.13.14",
+      "published_at": "2026-12-28T17:59:23Z",
+      "html_url": "https://github.com/opentofu/opentofu/releases/tag/v1.13.14"
     },
     "vscode": {
       "tag": "1.151.1",
@@ -37,23 +37,25 @@
     }
   },
   "signals_unchanged_vs_prior_cloud_run": {
-    "baseline": "2026-12-27 scheduled run",
+    "baseline": "2026-12-28 scheduled run",
     "unchanged": [
       "terraform v1.17.3",
-      "opentofu v1.13.13",
       "vscode 1.151.1",
       "hashicorp-vscode-terraform v2.40.1"
-    ]
+    ],
+    "changed": ["opentofu v1.13.13 → v1.13.14"]
   },
-  "changed": [],
+  "changed": [
+    {
+      "id": "opentofu",
+      "from": "v1.13.13",
+      "to": "v1.13.14"
+    }
+  ],
   "errors": [
     {
       "component": "gh",
       "error": "GH_TOKEN environment variable is set but invalid (HTTP 401); unset GH_TOKEN before gh issue list"
-    },
-    {
-      "component": "check.mjs",
-      "error": "Unauthenticated fetch returned HTTP 403 for terraform and vscode on first pass this run; check.mjs gh api fallback restored and re-run succeeded"
     }
   ],
   "owner_interrupt_required": false,
