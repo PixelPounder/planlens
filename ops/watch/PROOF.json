@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2026-12-31",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
-  "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "note": "Every scenario starts undemonstrated until LAUNCH.md drills pass. Interactive `node planlens/ops/watch/check.mjs` does not count. Scheduled Cursor Cloud watch runs add evidence only; they are not all-clear while GH_TOKEN env 401 persists.",
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,76 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2026-12-26T15:00:54.091Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+      "run_id": "bc-5dde1dc6-bbdf-4827-b6f8-ac5d20d82a8b",
+      "run_url": "https://cursor.com/agents/bc-5dde1dc6-bbdf-4827-b6f8-ac5d20d82a8b",
+      "check_mjs": "ok",
+      "upstream_signals_unchanged_vs_2026_12_23": true,
+      "github_issues_open": 0,
+      "gh_env_error": "GH_TOKEN set but invalid (401); polled inbox with GH_TOKEN unset",
+      "polar": "skipped_no_credentials",
+      "marketplace": "not_listed",
+      "all_clear": false
+    },
+    {
+      "at": "2026-12-27T15:01:59.365Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+      "run_id": "bc-23e7f65c-6758-43ad-b326-7e8e7ac1129f",
+      "run_url": "https://cursor.com/agents/bc-23e7f65c-6758-43ad-b326-7e8e7ac1129f",
+      "check_mjs": "ok",
+      "upstream_signals_unchanged_vs_2026_12_26": true,
+      "github_issues_open": 0,
+      "gh_env_error": "GH_TOKEN set but invalid (401); polled inbox with GH_TOKEN unset",
+      "polar": "skipped_no_credentials",
+      "marketplace": "not_listed",
+      "all_clear": false
+    },
+    {
+      "at": "2026-12-28T15:01:24.364Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+      "run_id": "bc-7755c01a-8035-4acd-8c49-1bb790ff73e3",
+      "run_url": "https://cursor.com/agents/bc-7755c01a-8035-4acd-8c49-1bb790ff73e3",
+      "check_mjs": "ok_after_gh_api_fallback_restore",
+      "upstream_signals_unchanged_vs_2026_12_27": true,
+      "github_issues_open": 0,
+      "gh_env_error": "GH_TOKEN set but invalid (401); polled inbox with GH_TOKEN unset",
+      "polar": "skipped_no_credentials",
+      "marketplace": "not_listed",
+      "all_clear": false
+    },
+    {
+      "at": "2026-12-30T15:03:57.749Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+      "run_id": "bc-3f5e974b-8c6e-4e13-a793-31057f57079d",
+      "run_url": "https://cursor.com/agents/bc-3f5e974b-8c6e-4e13-a793-31057f57079d",
+      "check_mjs": "ok",
+      "upstream_opentofu": "v1.13.13 → v1.13.14 vs 2026-12-28 baseline",
+      "github_issues_open": 0,
+      "gh_env_error": "GH_TOKEN set but invalid (401); polled inbox with GH_TOKEN unset",
+      "polar": "skipped_no_credentials",
+      "marketplace": "not_listed",
+      "all_clear": false
+    },
+    {
+      "at": "2026-12-31T15:05:23.808Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+      "run_id": "bc-24b297c6-eac4-4093-9938-d3a31c2f1180",
+      "run_url": "https://cursor.com/agents/bc-24b297c6-eac4-4093-9938-d3a31c2f1180",
+      "check_mjs": "ok",
+      "upstream_signals_unchanged_vs_2026_12_30": true,
+      "github_issues_open": 0,
+      "gh_env_error": "GH_TOKEN set but invalid (401); polled inbox with GH_TOKEN unset",
+      "polar": "skipped_no_credentials",
+      "marketplace": "not_listed",
+      "all_clear": false
+    }
+  ]
 }
