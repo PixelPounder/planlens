@@ -1,9 +1,9 @@
 {
-  "ran_at": "2026-12-30T15:03:57.749Z",
+  "ran_at": "2026-12-31T15:05:23.808Z",
   "script": "planlens/ops/watch/check.mjs",
   "cursor_automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
-  "cursor_run_id": "bc-3f5e974b-8c6e-4e13-a793-31057f57079d",
-  "cursor_run_url": "https://cursor.com/agents/bc-3f5e974b-8c6e-4e13-a793-31057f57079d",
+  "cursor_run_id": "bc-24b297c6-eac4-4093-9938-d3a31c2f1180",
+  "cursor_run_url": "https://cursor.com/agents/bc-24b297c6-eac4-4093-9938-d3a31c2f1180",
   "execution": "cursor_cloud_scheduled",
   "support_inbox": "https://github.com/PixelPounder/planlens/issues",
   "github_issues_checked": true,
@@ -37,21 +37,16 @@
     }
   },
   "signals_unchanged_vs_prior_cloud_run": {
-    "baseline": "2026-12-28 scheduled run",
+    "baseline": "2026-12-30 scheduled run",
     "unchanged": [
       "terraform v1.17.3",
+      "opentofu v1.13.14",
       "vscode 1.151.1",
       "hashicorp-vscode-terraform v2.40.1"
     ],
-    "changed": ["opentofu v1.13.13 → v1.13.14"]
+    "changed": []
   },
-  "changed": [
-    {
-      "id": "opentofu",
-      "from": "v1.13.13",
-      "to": "v1.13.14"
-    }
-  ],
+  "changed": [],
   "errors": [
     {
       "component": "gh",
