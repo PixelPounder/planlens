@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
   "note": "Every scenario starts undemonstrated until LAUNCH.md drills pass. Interactive `node planlens/ops/watch/check.mjs` does not count. Scheduled Cursor Cloud watch runs add evidence only; they are not all-clear while GH_TOKEN env 401 persists.",
@@ -86,6 +86,20 @@
       "run_url": "https://cursor.com/agents/bc-24b297c6-eac4-4093-9938-d3a31c2f1180",
       "check_mjs": "ok",
       "upstream_signals_unchanged_vs_2026_12_30": true,
+      "github_issues_open": 0,
+      "gh_env_error": "GH_TOKEN set but invalid (401); polled inbox with GH_TOKEN unset",
+      "polar": "skipped_no_credentials",
+      "marketplace": "not_listed",
+      "all_clear": false
+    },
+    {
+      "at": "2027-01-01T15:01:15.347Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+      "run_id": "bc-89af87cf-8e78-4ea3-90af-66d0f0d6d88a",
+      "run_url": "https://cursor.com/agents/bc-89af87cf-8e78-4ea3-90af-66d0f0d6d88a",
+      "check_mjs": "ok",
+      "upstream_signals_unchanged_vs_2026_12_31": true,
       "github_issues_open": 0,
       "gh_env_error": "GH_TOKEN set but invalid (401); polled inbox with GH_TOKEN unset",
       "polar": "skipped_no_credentials",

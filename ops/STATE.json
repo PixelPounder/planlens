@@ -50,7 +50,7 @@
   },
   "watch": {
     "script": "planlens/ops/watch/check.mjs",
-    "last_run": "2026-12-31T15:05:23.808Z",
+    "last_run": "2027-01-01T15:01:15.347Z",
     "cursor_automation": "created",
     "cursor_automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
     "unattended_demonstrated": false,

@@ -1,14 +1,14 @@
 {
-  "ran_at": "2026-12-31T15:05:23.808Z",
+  "ran_at": "2027-01-01T15:01:15.347Z",
   "script": "planlens/ops/watch/check.mjs",
   "cursor_automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
-  "cursor_run_id": "bc-24b297c6-eac4-4093-9938-d3a31c2f1180",
-  "cursor_run_url": "https://cursor.com/agents/bc-24b297c6-eac4-4093-9938-d3a31c2f1180",
+  "cursor_run_id": "bc-89af87cf-8e78-4ea3-90af-66d0f0d6d88a",
+  "cursor_run_url": "https://cursor.com/agents/bc-89af87cf-8e78-4ea3-90af-66d0f0d6d88a",
   "execution": "cursor_cloud_scheduled",
   "support_inbox": "https://github.com/PixelPounder/planlens/issues",
   "github_issues_checked": true,
   "github_issues_open_count": 0,
-  "github_issues_method": "gh issue list with GH_TOKEN unset; confirmed via GitHub search is:issue is:open",
+  "github_issues_method": "gh issue list with GH_TOKEN unset",
   "github_issues_note": "GH_TOKEN is set in the runner environment but returns HTTP 401; issue inbox polled only after unsetting GH_TOKEN.",
   "polar_checked": false,
   "polar_note": "No Polar API credentials in environment; skipped.",
@@ -37,7 +37,7 @@
     }
   },
   "signals_unchanged_vs_prior_cloud_run": {
-    "baseline": "2026-12-30 scheduled run",
+    "baseline": "2026-12-31 scheduled run",
     "unchanged": [
       "terraform v1.17.3",
       "opentofu v1.13.14",
