@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-27",
+  "updated": "2027-01-02",
   "customers_may_install": false,
   "payout_complete_authorizes_listing": false,
-  "note": "Every scenario starts undemonstrated. Interactive `node planlens/ops/watch/check.mjs` does not count. See ops/LAUNCH.md.",
-  "github_support_live": false,
-  "cursor_automation_created": false,
+  "note": "Every scenario starts undemonstrated until passed per ops/LAUNCH.md. Interactive local check.mjs does not count.",
+  "github_support_live": true,
+  "cursor_automation_created": true,
   "unattended": {
     "cursor_desktop_closed": "undemonstrated",
     "machine_asleep": "undemonstrated",
@@ -21,5 +21,16 @@
     "surfaced_on": null,
     "owner_interrupted": null
   },
-  "evidence": []
+  "evidence": [
+    {
+      "at": "2027-01-02T15:02:52.638Z",
+      "kind": "scheduled_cursor_cloud_watch",
+      "automation_id": "3d19f091-a27c-11f1-b532-320a589b8025",
+      "run_id": "bc-ff4de2e2-2277-47a3-aa40-9c2b8a22a012",
+      "run_url": "https://cursor.com/agents/bc-ff4de2e2-2277-47a3-aa40-9c2b8a22a012",
+      "result": "partial",
+      "all_clear": false,
+      "notes": "check.mjs ran; 0 open GitHub issues (gh with GH_TOKEN unset); unauthenticated terraform/vscode release fetch HTTP 403; gh api fallback OK; invalid GH_TOKEN in runner env; Polar skipped; marketplaces not listed."
+    }
+  ]
 }
